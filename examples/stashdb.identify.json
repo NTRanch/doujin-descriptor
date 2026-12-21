@@ -1,0 +1,1 @@
+{"box_id":"stashdb","display_name":"StashDB (specimen identify descriptor - activation withheld)","endpoints":{"query":"https://stashdb.org/graphql"},"fingerprint_kinds":["oshash","phash"],"kind":"identify_box","max_matches":10,"rate_limit":{"min_interval_ms":1000},"requires_api_key":true,"schema_version":1}
